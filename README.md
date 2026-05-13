@@ -65,6 +65,7 @@ solana-lottery verify --audit audit.json
 
 ---
 
+
 ## ⚙️ Technical Details
 
 | Component | Logic |
